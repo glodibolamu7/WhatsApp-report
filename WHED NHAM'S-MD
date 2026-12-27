@@ -1,0 +1,7 @@
+import connectToWhatsapp from './WHED NHAM'S-M D/crew.js'
+import handleIncomingMessage from './events/messageHandler.js'
+
+(async() => {
+    await connectToWhatsapp(handleIncomingMessage)
+        console.log('established !')
+})()
